@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Privacy Policy — Calendar Puzzle</title>
+        <style>
+            :root {
+                --bg: #f6f3eb;
+                --paper: #fffdf8;
+                --ink: #1e2436;
+                --muted: #5a6275;
+                --line: #e3ddd0;
+                --accent: #d9483b;
+                --badge-bg: #eef5f0;
+                --badge-ink: #1f5c3a;
+                --code-bg: #f1ede3;
+            }
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --bg: #15171d;
+                    --paper: #1d2028;
+                    --ink: #eceef4;
+                    --muted: #a4acb9;
+                    --line: #2e3340;
+                    --accent: #f06558;
+                    --badge-bg: #1c3127;
+                    --badge-ink: #7edba8;
+                    --code-bg: #272b36;
+                }
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                background: var(--bg);
+                color: var(--ink);
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans',
+                    'Microsoft YaHei UI', 'Noto Sans', sans-serif;
+                line-height: 1.7;
+                -webkit-font-smoothing: antialiased;
+            }
+            .wrap {
+                max-width: 780px;
+                margin: 0 auto;
+                padding: 36px 20px 64px;
+            }
+            .card {
+                background: var(--paper);
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                padding: 36px 38px;
+                box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+            }
+            @media (max-width: 600px) {
+                .card {
+                    padding: 24px 20px;
+                }
+            }
+            header {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: flex-start;
+                justify-content: space-between;
+                gap: 16px;
+                padding-bottom: 22px;
+                border-bottom: 1px solid var(--line);
+            }
+            .brand {
+                display: flex;
+                flex-direction: column;
+                gap: 4px;
+            }
+            .eyebrow {
+                font-size: 12px;
+                font-weight: 700;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                color: var(--accent);
+            }
+            h1 {
+                margin: 0;
+                font-size: 28px;
+                line-height: 1.25;
+            }
+            .meta {
+                margin: 4px 0 0;
+                font-size: 13px;
+                color: var(--muted);
+            }
+            .lang-box {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 13px;
+                color: var(--muted);
+            }
+            .lang-box select {
+                padding: 6px 10px;
+                border-radius: 8px;
+                border: 1px solid var(--line);
+                background: var(--bg);
+                color: var(--ink);
+                font-size: 13px;
+                cursor: pointer;
+            }
+            .pill-row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                margin: 22px 0 6px;
+            }
+            .pill {
+                display: inline-block;
+                padding: 4px 11px;
+                border-radius: 999px;
+                background: var(--badge-bg);
+                color: var(--badge-ink);
+                font-size: 12.5px;
+                font-weight: 600;
+            }
+            h2 {
+                margin: 28px 0 10px;
+                font-size: 18px;
+                line-height: 1.35;
+            }
+            p {
+                margin: 0 0 12px;
+            }
+            ul {
+                margin: 0 0 14px;
+                padding-inline-start: 22px;
+            }
+            li {
+                margin-bottom: 6px;
+            }
+            code {
+                font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+                font-size: 0.9em;
+                padding: 1px 6px;
+                border-radius: 5px;
+                background: var(--code-bg);
+            }
+            a {
+                color: var(--accent);
+                text-decoration: none;
+            }
+            a:hover {
+                text-decoration: underline;
+            }
+            footer {
+                margin-top: 28px;
+                padding-top: 18px;
+                border-top: 1px solid var(--line);
+                font-size: 13px;
+                color: var(--muted);
+            }
+        </style>
+    </head>
+    <body>
+        <main class="wrap">
+            <article class="card">
+                <header>
+                    <div class="brand">
+                        <span class="eyebrow" id="t-app">Calendar Puzzle · Chrome Extension</span>
+                        <h1 id="t-title">Privacy Policy</h1>
+                        <p class="meta" id="t-updated">Effective Date: November 28, 2026</p>
+                    </div>
+                    <label class="lang-box">
+                        <span id="t-lang-label">Language</span>
+                        <select id="lang-select" aria-label="Language"></select>
+                    </label>
+                </header>
+
+                <div class="pill-row" id="t-pills">
+                    <span class="pill">No Data Collection</span>
+                    <span class="pill">No Network Requests</span>
+                    <span class="pill">Zero Host Permissions</span>
+                    <span class="pill">No Ads or Telemetry</span>
+                </div>
+
+                <section>
+                    <h2 id="t-s1-h">1. Overview</h2>
+                    <p id="t-s1-p">
+                        Calendar Puzzle is a free, offline daily calendar polyomino puzzle extension for Google Chrome.
+                        We do not collect, transmit, sell, or share any personal information, browsing history, webpage
+                        content, analytics, or telemetry. The extension makes zero external network requests and
+                        declares zero host permissions.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 id="t-s2-h">2. Local Storage</h2>
+                    <p id="t-s2-p">
+                        To preserve your gameplay experience on your device, the extension stores the following
+                        non-personal game state locally using <code>chrome.storage.local</code> and browser
+                        <code>localStorage</code>:
+                    </p>
+                    <ul id="t-s2-list">
+                        <li>Your in-progress puzzle board, undo history, and elapsed timer draft</li>
+                        <li>Device-specific preferences: popup vs. side panel mode, daily reminder badge toggle, UI language, and tutorial completion status</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 id="t-s3-h">3. Optional Cross-Device Sync (Chrome Sync)</h2>
+                    <p id="t-s3-p">
+                        If you are signed into Google Chrome with Sync enabled, the extension uses
+                        <code>chrome.storage.sync</code> to sync your selected theme, difficulty tier, sound setting,
+                        and monthly puzzle completion records (dates completed, elapsed times, move counts, hints used,
+                        and board solutions) across your own Chrome browsers. This data is handled solely by Google
+                        Chrome Sync under your own Google account and is never accessible to the developer or any third
+                        party.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 id="t-s4-h">4. Chrome Permissions Used</h2>
+                    <ul id="t-s4-list">
+                        <li><code>sidePanel</code> — Opens the puzzle in Chrome's Side Panel and allows switching between popup and side panel.</li>
+                        <li><code>storage</code> — Saves your local drafts, preferences, and synced puzzle records.</li>
+                        <li><code>contextMenus</code> — Adds quick actions on the extension toolbar icon's right-click menu.</li>
+                        <li><code>alarms</code> — Schedules midnight and periodic refreshes for the optional daily reminder badge.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 id="t-s5-h">5. Deleting Your Data</h2>
+                    <p id="t-s5-p">
+                        You remain in complete control of your data. Uninstalling the extension removes its local
+                        storage on your device. You can also clear synced extension data at any time through your
+                        Chrome Sync settings.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 id="t-s6-h">6. Contact &amp; Support</h2>
+                    <p id="t-s6-p">
+                        If you have questions about this privacy policy or the extension, please open an issue on our
+                        support repository:
+                        <a id="support-link" href="https://github.com/bighorncattle/calendar-puzzle-support/issues" rel="noopener noreferrer"
+                            >GitHub Issues</a
+                        >.
+                    </p>
+                </section>
+
+                <footer id="t-footer">Calendar Puzzle — Free, offline, zero-tracking Chrome Extension.</footer>
+            </article>
+        </main>
+
+        <script>
+            const LOCALES = [
+                ['en', 'English'],
+                ['zh-CN', '简体中文'],
+                ['zh-TW', '繁體中文'],
+                ['ja', '日本語'],
+                ['ko', '한국어'],
+                ['de', 'Deutsch'],
+                ['fr', 'Français'],
+                ['es', 'Español'],
+                ['pt-BR', 'Português (Brasil)'],
+                ['it', 'Italiano'],
+                ['ru', 'Русский'],
+                ['uk', 'Українська'],
+                ['nl', 'Nederlands'],
+                ['pl', 'Polski'],
+                ['tr', 'Türkçe'],
+                ['vi', 'Tiếng Việt'],
+                ['th', 'ไทย'],
+                ['id', 'Bahasa Indonesia'],
+                ['ms', 'Bahasa Melayu'],
+                ['hi', 'हिन्दी'],
+                ['ar', 'العربية'],
+                ['sv', 'Svenska'],
+                ['da', 'Dansk'],
+                ['fi', 'Suomi'],
+                ['cs', 'Čeština'],
+                ['el', 'Ελληνικά'],
+                ['ro', 'Română'],
+                ['hu', 'Magyar'],
+            ]
+
+            const COPY = {
+                en: {
+                    app: 'Calendar Puzzle · Chrome Extension',
+                    title: 'Privacy Policy',
+                    updated: 'Effective Date: November 28, 2026',
+                    langLabel: 'Language',
+                    pills: ['No Data Collection', 'No Network Requests', 'Zero Host Permissions', 'No Ads or Telemetry'],
+                    s1h: '1. Overview',
+                    s1p: 'Calendar Puzzle is a free, offline daily calendar polyomino puzzle extension for Google Chrome. We do not collect, transmit, sell, or share any personal information, browsing history, webpage content, analytics, or telemetry. The extension makes zero external network requests and declares zero host permissions.',
+                    s2h: '2. Local Storage',
+                    s2p: 'To preserve your gameplay experience on your device, the extension stores the following non-personal game state locally using <code>chrome.storage.local</code> and browser <code>localStorage</code>:',
+                    s2l: [
+                        'Your in-progress puzzle board, undo history, and elapsed timer draft',
+                        'Device-specific preferences: popup vs. side panel mode, daily reminder badge toggle, UI language, and tutorial completion status',
+                    ],
+                    s3h: '3. Optional Cross-Device Sync (Chrome Sync)',
+                    s3p: 'If you are signed into Google Chrome with Sync enabled, the extension uses <code>chrome.storage.sync</code> to sync your selected theme, difficulty tier, sound setting, and monthly puzzle completion records across your own Chrome browsers. This data is handled solely by Google Chrome Sync under your own Google account and is never accessible to the developer or any third party.',
+                    s4h: '4. Chrome Permissions Used',
+                    s4l: [
+                        '<code>sidePanel</code> — Opens the puzzle in Chrome’s Side Panel and lets you switch between popup and side panel.',
+                        '<code>storage</code> — Saves local drafts, preferences, and synced puzzle records.',
+                        '<code>contextMenus</code> — Adds quick actions on the extension toolbar icon’s right-click menu.',
+                        '<code>alarms</code> — Schedules midnight and periodic refreshes for the optional daily reminder badge.',
+                    ],
+                    s5h: '5. Deleting Your Data',
+                    s5p: 'You remain in complete control of your data. Uninstalling the extension removes its local storage on your device. You can also clear synced extension data at any time through your Chrome Sync settings.',
+                    s6h: '6. Contact & Support',
+                    s6p: 'If you have questions about this privacy policy or the extension, please open an issue on the project repository:',
+                    footer: 'Calendar Puzzle — Free, offline, zero-tracking Chrome Extension.',
+                },
+                'zh-CN': {
+                    app: '日历拼图 · Chrome 扩展',
+                    title: '隐私说明',
+                    updated: '生效日期：2026 年 11 月 28 日',
+                    langLabel: '语言',
+                    pills: ['不收集个人数据', '零外网请求', '零 Host 权限', '无广告无遥测'],
+                    s1h: '1. 总体原则',
+                    s1p: '「日历拼图」是一款免费、纯离线运行的 Google Chrome 浏览器扩展。本扩展不收集、不传输、不出售也不共享任何个人信息、浏览记录、网页内容、使用统计或遥测数据；运行过程中不发起任何外部网络请求，也不申请任何 host 权限。',
+                    s2h: '2. 本地存储',
+                    s2p: '为了在本机保存您的游玩进度与偏好，本扩展仅在本地使用 <code>chrome.storage.local</code> 与浏览器 <code>localStorage</code> 存储以下非个人游戏数据：',
+                    s2l: [
+                        '进行中的棋盘草稿、撤销历史记录与计时进度',
+                        '本机独立设置：弹窗 / 侧边栏打开方式、每日未打卡角标开关、界面语言及新手教学完成状态',
+                    ],
+                    s3h: '3. 跨设备同步（Chrome Sync）',
+                    s3p: '若您登录了 Google Chrome 并开启了同步功能，本扩展会使用 <code>chrome.storage.sync</code> 在您自己的 Chrome 浏览器之间同步所选主题、难度档位、音效开关与按月分片的打卡记录（完成日期、用时、步数、提示次数及摆法）。这些数据仅保存在您自己的 Chrome 账号同步空间内，开发者与任何第三方均无法访问。',
+                    s4h: '4. 扩展权限用途',
+                    s4l: [
+                        '<code>sidePanel</code> — 支持在 Chrome 侧边栏打开游戏，并在弹窗与侧边栏之间一键切换。',
+                        '<code>storage</code> — 保存本地草稿、偏好设置以及跨设备同步的打卡成绩。',
+                        '<code>contextMenus</code> — 仅在扩展图标的右键菜单中提供打开方式与角标提醒快捷入口。',
+                        '<code>alarms</code> — 按系统时区定时刷新跨日零点与每日未打卡提醒角标。',
+                    ],
+                    s5h: '5. 数据删除',
+                    s5p: '您对自己的数据拥有完全控制权。卸载本扩展即可清除本机存储的全部数据；您也可随时在 Chrome 同步设置中清除已同步的扩展数据。',
+                    s6h: '6. 联系与支持',
+                    s6p: '如对本隐私说明或扩展功能有任何疑问，欢迎在项目仓库提交 Issue：',
+                    footer: '日历拼图 — 免费、离线、零追踪的 Chrome 浏览器扩展。',
+                },
+                'zh-TW': {
+                    app: '日曆拼圖 · Chrome 擴充功能',
+                    title: '隱私權說明',
+                    updated: '生效日期：2026 年 11 月 28 日',
+                    langLabel: '語言',
+                    pills: ['不收集個人資料', '零外部網路連線', '零 Host 權限', '無廣告無遙測'],
+                    s1h: '1. 總體原則',
+                    s1p: '「日曆拼圖」是一款免費、純離線運作的 Google Chrome 擴充功能。我們不會收集、傳輸、販售或分享任何個人資訊、瀏覽紀錄、網頁內容、分析統計或遙測資料；運作過程不發起任何外部網路請求，亦未宣告任何 host 權限。',
+                    s2h: '2. 本機儲存',
+                    s2p: '為在本機保留您的遊玩進度與偏好設定，本擴充功能僅於本機使用 <code>chrome.storage.local</code> 與 <code>localStorage</code> 儲存以下非個人遊戲狀態：',
+                    s2l: [
+                        '進行中的棋盤草稿、復原紀錄與計時進度',
+                        '本機專屬設定：彈窗 / 側邊欄開啟方式、每日未打卡角標開關、介面語言與新手教學完成狀態',
+                    ],
+                    s3h: '3. 跨裝置同步（Chrome Sync）',
+                    s3p: '若您已登入 Google Chrome 並啟用同步功能，本擴充功能會透過 <code>chrome.storage.sync</code> 在您自己的 Chrome 瀏覽器間同步主題、難度檔位、音效開關與按月儲存的打卡紀錄。此類資料僅存於您本人的 Google Chrome 同步帳號中，開發者及任何第三方均無法存取。',
+                    s4h: '4. 權限用途',
+                    s4l: [
+                        '<code>sidePanel</code> — 支援於 Chrome 側邊欄開啟遊戲，並在彈窗與側邊欄間切換。',
+                        '<code>storage</code> — 儲存本機草稿、偏好設定與跨裝置同步紀錄。',
+                        '<code>contextMenus</code> — 僅於工具列擴充圖示右鍵選單提供快速切換與提醒開關。',
+                        '<code>alarms</code> — 依系統時區排程跨日零點更新每日未打卡角標。',
+                    ],
+                    s5h: '5. 資料刪除',
+                    s5p: '您完全掌控自己的資料。解除安裝擴充功能即可清除本機資料，亦可隨時於 Chrome 同步設定中清除同步紀錄。',
+                    s6h: '6. 聯絡與支援',
+                    s6p: '若對本隱私權說明或擴充功能有任何疑問，請前往專案儲存庫提交 Issue：',
+                    footer: '日曆拼圖 — 免費、離線、零追蹤的 Chrome 擴充功能。',
+                },
+                ja: {
+                    app: 'カレンダーパズル · Chrome 拡張機能',
+                    title: 'プライバシーポリシー',
+                    updated: '発効日: 2026年11月28日',
+                    langLabel: '言語',
+                    pills: ['データ収集なし', '外部通信なし', 'host 権限なし', '広告・計測なし'],
+                    s1h: '1. 概要',
+                    s1p: 'カレンダーパズルは無料・完全オフラインで動作する Google Chrome 拡張機能です。個人情報、閲覧履歴、Webページの内容、アクセス解析、テレメトリを一切収集・送信・販売しません。外部へのネットワーク通信は行わず、host 権限も要求しません。',
+                    s2h: '2. ローカルストレージ',
+                    s2p: '端末上でプレイ状態を保持するため、<code>chrome.storage.local</code> と <code>localStorage</code> に次の非個人データのみを保存します：',
+                    s2l: ['進行中の盤面、アンドゥ履歴、経過タイマーの下書き', '端末固有設定：ポップアップ／サイドパネル表示、バッジ通知、UI 言語、チュートリアル完了状態'],
+                    s3h: '3. Chrome 同期（chrome.storage.sync）',
+                    s3p: 'Chrome 同期が有効な場合、テーマ・難易度・サウンド設定および月別のクリア記録がご自身の Chrome アカウント経由（<code>chrome.storage.sync</code>）で同期されます。開発者や第三者がこれらのデータにアクセスすることはありません。',
+                    s4h: '4. 使用する権限',
+                    s4l: [
+                        '<code>sidePanel</code> — サイドパネルでの表示およびポップアップとの相互切替のため。',
+                        '<code>storage</code> — 下書き・設定・同期記録の保存のため。',
+                        '<code>contextMenus</code> — ツールバーアイコン右クリックメニューの表示のため。',
+                        '<code>alarms</code> — 日付変更時に未達成バッジを自動更新するため。',
+                    ],
+                    s5h: '5. データの削除',
+                    s5p: '拡張機能をアンインストールすると端末内のデータは削除されます。同期データも Chrome の同期設定からいつでも消去できます。',
+                    s6h: '6. お問い合わせ',
+                    s6p: 'ご質問や不具合報告はプロジェクトリポジトリの Issue からお知らせください：',
+                    footer: 'カレンダーパズル — 無料・オフライン・トラッキングなしの Chrome 拡張機能。',
+                },
+                ko: {
+                    app: '달력 퍼즐 · Chrome 확장 프로그램',
+                    title: '개인정보처리방침',
+                    updated: '시행일: 2026년 11월 28일',
+                    langLabel: '언어',
+                    pills: ['데이터 수집 없음', '외부 통신 없음', 'host 권한 없음', '광고·추적 없음'],
+                    s1h: '1. 개요',
+                    s1p: '달력 퍼즐은 무료 오프라인 Google Chrome 확장 프로그램입니다. 개인정보, 방문 기록, 웹페이지 내용, 분석 또는 텔레메트리를 수집·전송·판매하지 않으며 외부 네트워크 요청과 host 권한을 사용하지 않습니다.',
+                    s2h: '2. 로컬 저장소',
+                    s2p: '기기 내 진행 상태 유지를 위해 <code>chrome.storage.local</code> 및 <code>localStorage</code>에 다음 비개인 게임 데이터만 저장합니다:',
+                    s2l: ['진행 중인 보드 상태, 실행 취소 기록, 경과 타이머', '기기 설정: 팝업/사이드 패널 모드, 알림 배지, UI 언어, 튜토리얼 완료 여부'],
+                    s3h: '3. Chrome 동기화 (chrome.storage.sync)',
+                    s3p: 'Chrome 동기화를 사용하는 경우 선택한 테마, 난이도, 사운드 설정 및 월별 완료 기록이 본인 Chrome 계정(<code>chrome.storage.sync</code>)을 통해 동기화됩니다. 개발자나 제3자는 이 데이터에 접근할 수 없습니다.',
+                    s4h: '4. 사용 권한',
+                    s4l: [
+                        '<code>sidePanel</code> — 사이드 패널 실행 및 팝업↔사이드 패널 전환.',
+                        '<code>storage</code> — 로컬 임시 저장, 설정 및 완료 기록 동기화.',
+                        '<code>contextMenus</code> — 확장 아이콘 우클릭 빠른 메뉴 제공.',
+                        '<code>alarms</code> — 자정 날짜 변경 시 일일 알림 배지 갱신.',
+                    ],
+                    s5h: '5. 데이터 삭제',
+                    s5p: '확장 프로그램을 삭제하면 기기의 로컬 데이터가 제거되며, 동기화 데이터는 Chrome 동기화 설정에서 언제든 삭제할 수 있습니다.',
+                    s6h: '6. 문의 및 지원',
+                    s6p: '문의 사항은 프로젝트 저장소의 Issue를 통해 남겨 주세요:',
+                    footer: '달력 퍼즐 — 무료·오프라인·무추적 Chrome 확장 프로그램.',
+                },
+                de: {
+                    app: 'Kalender-Puzzle · Chrome-Erweiterung',
+                    title: 'Datenschutzerklärung',
+                    updated: 'Gültig ab: 28. November 2026',
+                    langLabel: 'Sprache',
+                    pills: ['Keine Datenerhebung', 'Keine Netzwerkanfragen', 'Keine Host-Rechte', 'Werbe- & Trackingfrei'],
+                    s1h: '1. Überblick',
+                    s1p: 'Kalender-Puzzle ist eine kostenlose Offline-Erweiterung für Google Chrome. Wir erheben, übertragen, verkaufen oder teilen keinerlei personenbezogene Daten, Browserverläufe, Webseiteninhalte, Analysen oder Telemetrie. Es erfolgen keine externen Netzwerkanfragen und es werden keine Host-Berechtigungen angefordert.',
+                    s2h: '2. Lokaler Speicher',
+                    s2p: 'Zur Speicherung Ihres Spielfortschritts auf dem Gerät werden ausschließlich nicht-personenbezogene Spielstände über <code>chrome.storage.local</code> und <code>localStorage</code> gespeichert:',
+                    s2l: ['Laufender Spielstand, Rückgängig-Verlauf und Timer', 'Geräteeinstellungen: Popup/Seitenleiste, Erinnerungs-Badge, Sprache, Tutorial-Status'],
+                    s3h: '3. Chrome-Synchronisierung (chrome.storage.sync)',
+                    s3p: 'Wenn Chrome Sync aktiviert ist, werden Design, Schwierigkeitsstufe, Ton-Einstellung und monatliche Spielrekorde über <code>chrome.storage.sync</code> ausschließlich in Ihrem eigenen Google-Konto synchronisiert. Weder Entwickler noch Dritte haben Zugriff.',
+                    s4h: '4. Verwendete Berechtigungen',
+                    s4l: [
+                        '<code>sidePanel</code> — Öffnen in der Chrome-Seitenleiste und Wechsel zwischen Popup und Seitenleiste.',
+                        '<code>storage</code> — Speichern von Spielständen, Einstellungen und synchronisierten Rekorden.',
+                        '<code>contextMenus</code> — Rechtsklick-Menü auf dem Erweiterungssymbol.',
+                        '<code>alarms</code> — Automatische Aktualisierung des Erinnerungs-Badges um Mitternacht.',
+                    ],
+                    s5h: '5. Datenlöschung',
+                    s5p: 'Durch Deinstallieren der Erweiterung werden alle lokalen Daten entfernt. Synchronisierte Daten lassen sich jederzeit in den Chrome-Sync-Einstellungen löschen.',
+                    s6h: '6. Kontakt & Support',
+                    s6p: 'Bei Fragen erstellen Sie bitte ein Issue im Projekt-Repository:',
+                    footer: 'Kalender-Puzzle — Kostenlose, offline nutzbare Chrome-Erweiterung ohne Tracking.',
+                },
+                fr: {
+                    app: 'Puzzle Calendrier · Extension Chrome',
+                    title: 'Politique de confidentialité',
+                    updated: 'Date d’effet : 28 novembre 2026',
+                    langLabel: 'Langue',
+                    pills: ['Aucune collecte', 'Aucune requête réseau', 'Zéro droit d’hôte', 'Sans pub ni suivi'],
+                    s1h: '1. Présentation',
+                    s1p: 'Puzzle Calendrier est une extension gratuite et hors ligne pour Google Chrome. Nous ne collectons, ne transmettons, ne vendons ni ne partageons aucune donnée personnelle, historique de navigation, contenu web ou télémétrie. L’extension n’effectue aucune requête réseau externe et ne demande aucune autorisation d’hôte.',
+                    s2h: '2. Stockage local',
+                    s2p: 'Pour conserver votre partie sur votre appareil, seules des données de jeu non personnelles sont enregistrées via <code>chrome.storage.local</code> et <code>localStorage</code> :',
+                    s2l: ['Plateau en cours, historique d’annulation et chronomètre', 'Préférences locales : mode pop-up/panneau latéral, badge de rappel, langue, état du tutoriel'],
+                    s3h: '3. Synchronisation Chrome (chrome.storage.sync)',
+                    s3p: 'Si Chrome Sync est activé, votre thème, niveau de difficulté, réglage audio et records mensuels sont synchronisés via <code>chrome.storage.sync</code> uniquement sur votre propre compte Google. Aucun serveur tiers ni développeur n’y accède.',
+                    s4h: '4. Autorisations utilisées',
+                    s4l: [
+                        '<code>sidePanel</code> — Affichage dans le panneau latéral et bascule avec la fenêtre pop-up.',
+                        '<code>storage</code> — Sauvegarde locale et synchronisation des records.',
+                        '<code>contextMenus</code> — Menu contextuel sur l’icône de l’extension.',
+                        '<code>alarms</code> — Mise à jour automatique du badge quotidien à minuit.',
+                    ],
+                    s5h: '5. Suppression des données',
+                    s5p: 'La désinstallation de l’extension supprime toutes les données locales. Les données synchronisées peuvent être effacées à tout moment dans les paramètres Chrome Sync.',
+                    s6h: '6. Contact et support',
+                    s6p: 'Pour toute question, ouvrez une issue sur le dépôt du projet :',
+                    footer: 'Puzzle Calendrier — Extension Chrome gratuite, hors ligne et sans suivi.',
+                },
+                es: {
+                    app: 'Puzle Calendario · Extensión de Chrome',
+                    title: 'Política de privacidad',
+                    updated: 'Fecha de vigencia: 28 de noviembre de 2026',
+                    langLabel: 'Idioma',
+                    pills: ['Sin recopilación de datos', 'Sin peticiones de red', 'Cero permisos de host', 'Sin anuncios ni rastreo'],
+                    s1h: '1. Resumen',
+                    s1p: 'Puzle Calendario es una extensión gratuita y sin conexión para Google Chrome. No recopilamos, transmitimos, vendemos ni compartimos datos personales, historial de navegación, contenido web ni telemetría. No realiza peticiones de red externas ni declara permisos de host.',
+                    s2h: '2. Almacenamiento local',
+                    s2p: 'Para conservar tu partida en tu dispositivo, guardamos únicamente estado de juego no personal en <code>chrome.storage.local</code> y <code>localStorage</code>:',
+                    s2l: ['Tablero en curso, historial de deshacer y cronómetro', 'Preferencias del dispositivo: modo pop-up/panel lateral, insignia diaria, idioma y estado del tutorial'],
+                    s3h: '3. Sincronización con Chrome (chrome.storage.sync)',
+                    s3p: 'Si usas Chrome Sync, tu tema, dificultad, sonido y registros mensuales se sincronizan mediante <code>chrome.storage.sync</code> únicamente dentro de tu propia cuenta de Google. Ni el desarrollador ni terceros tienen acceso.',
+                    s4h: '4. Permisos utilizados',
+                    s4l: [
+                        '<code>sidePanel</code> — Abre el juego en el panel lateral y permite alternar con el pop-up.',
+                        '<code>storage</code> — Guarda borradores locales, preferencias y registros sincronizados.',
+                        '<code>contextMenus</code> — Añade accesos rápidos en el clic derecho del icono.',
+                        '<code>alarms</code> — Actualiza automáticamente la insignia diaria al cambiar de día.',
+                    ],
+                    s5h: '5. Eliminación de datos',
+                    s5p: 'Desinstalar la extensión elimina todos los datos locales. Los datos sincronizados pueden borrarse en cualquier momento desde la configuración de Chrome Sync.',
+                    s6h: '6. Contacto y soporte',
+                    s6p: 'Si tienes preguntas, abre un issue en el repositorio del proyecto:',
+                    footer: 'Puzle Calendario — Extensión de Chrome gratuita, sin conexión y sin rastreo.',
+                },
+                'pt-BR': {
+                    app: 'Quebra-Cabeça Calendário · Extensão Chrome',
+                    title: 'Política de Privacidade',
+                    updated: 'Vigência: 28 de novembro de 2026',
+                    langLabel: 'Idioma',
+                    pills: ['Sem coleta de dados', 'Zero requisições de rede', 'Zero permissões de host', 'Sem anúncios ou rastreio'],
+                    s1h: '1. Visão geral',
+                    s1p: 'Quebra-Cabeça Calendário é uma extensão gratuita e offline para Google Chrome. Não coletamos, transmitimos, vendemos nem compartilhamos dados pessoais, histórico de navegação, conteúdo de páginas ou telemetria. A extensão não faz requisições externas e não pede permissões de host.',
+                    s2h: '2. Armazenamento local',
+                    s2p: 'Para manter seu progresso no dispositivo, apenas dados não pessoais do jogo são salvos localmente com <code>chrome.storage.local</code> e <code>localStorage</code>:',
+                    s2l: ['Tabuleiro em andamento, histórico de desfazer e cronômetro', 'Preferências locais: modo pop-up/painel lateral, selo de lembrete, idioma e status do tutorial'],
+                    s3h: '3. Sincronização do Chrome (chrome.storage.sync)',
+                    s3p: 'Com o Chrome Sync ativado, tema, dificuldade, som e recordes mensais são sincronizados via <code>chrome.storage.sync</code> exclusivamente na sua própria conta Google. Nem o desenvolvedor nem terceiros têm acesso.',
+                    s4h: '4. Permissões utilizadas',
+                    s4l: [
+                        '<code>sidePanel</code> — Abre o jogo no painel lateral e permite alternar com o pop-up.',
+                        '<code>storage</code> — Salva progresso local, preferências e recordes sincronizados.',
+                        '<code>contextMenus</code> — Menu de clique direito no ícone da extensão.',
+                        '<code>alarms</code> — Atualiza o selo diário automaticamente à meia-noite.',
+                    ],
+                    s5h: '5. Exclusão de dados',
+                    s5p: 'Desinstalar a extensão remove os dados locais do dispositivo. Os dados sincronizados podem ser removidos a qualquer momento nas configurações do Chrome Sync.',
+                    s6h: '6. Contato e suporte',
+                    s6p: 'Em caso de dúvidas, abra uma issue no repositório do projeto:',
+                    footer: 'Quebra-Cabeça Calendário — Extensão Chrome gratuita, offline e sem rastreamento.',
+                },
+                it: {
+                    app: 'Puzzle Calendario · Estensione Chrome',
+                    title: 'Informativa sulla privacy',
+                    updated: 'Data di efficacia: 28 novembre 2026',
+                    langLabel: 'Lingua',
+                    pills: ['Nessuna raccolta dati', 'Zero richieste di rete', 'Zero permessi host', 'Senza pubblicità'],
+                    s1h: '1. Panoramica',
+                    s1p: 'Puzzle Calendario è un’estensione gratuita e offline per Google Chrome. Non raccogliamo, trasmettiamo, vendiamo o condividiamo dati personali, cronologia, contenuti web o telemetria. Zero richieste di rete esterne e zero permessi host.',
+                    s2h: '2. Archiviazione locale',
+                    s2p: 'Per conservare lo stato di gioco sul dispositivo salviamo solo dati di gioco non personali tramite <code>chrome.storage.local</code> e <code>localStorage</code>:',
+                    s2l: ['Partita in corso, cronologia annulla e timer', 'Preferenze locali: popup/pannello laterale, badge giornaliero, lingua e stato tutorial'],
+                    s3h: '3. Sincronizzazione Chrome (chrome.storage.sync)',
+                    s3p: 'Se Chrome Sync è attivo, tema, difficoltà, audio e record mensili vengono sincronizzati tramite <code>chrome.storage.sync</code> esclusivamente sul tuo account Google. Né lo sviluppatore né terze parti vi hanno accesso.',
+                    s4h: '4. Permessi utilizzati',
+                    s4l: [
+                        '<code>sidePanel</code> — Apertura nel pannello laterale e passaggio rapido con il popup.',
+                        '<code>storage</code> — Salvataggio bozze locali, preferenze e record sincronizzati.',
+                        '<code>contextMenus</code> — Menu rapido sul clic destro dell’icona.',
+                        '<code>alarms</code> — Aggiornamento automatico del badge a mezzanotte.',
+                    ],
+                    s5h: '5. Cancellazione dei dati',
+                    s5p: 'Disinstallando l’estensione i dati locali vengono eliminati. I dati sincronizzati possono essere rimossi dalle impostazioni di Chrome Sync.',
+                    s6h: '6. Contatti e supporto',
+                    s6p: 'Per domande apri una segnalazione sul repository del progetto:',
+                    footer: 'Puzzle Calendario — Estensione Chrome gratuita, offline e senza tracciamento.',
+                },
+                ru: {
+                    app: 'Календарь-пазл · Расширение Chrome',
+                    title: 'Политика конфиденциальности',
+                    updated: 'Дата вступления в силу: 28 ноября 2026 г.',
+                    langLabel: 'Язык',
+                    pills: ['Нет сбора данных', 'Нет сетевых запросов', 'Нет прав host', 'Без рекламы и трекинга'],
+                    s1h: '1. Общие положения',
+                    s1p: 'Календарь-пазл — бесплатное офлайн-расширение для Google Chrome. Мы не собираем, не передаём, не продаём и не делимся личными данными, историей браузера, содержимым веб-страниц или телеметрией. Расширение не делает внешних сетевых запросов и не запрашивает разрешения host.',
+                    s2h: '2. Локальное хранилище',
+                    s2p: 'Для сохранения прогресса на устройстве используются только неперсональные игровые данные в <code>chrome.storage.local</code> и <code>localStorage</code>:',
+                    s2l: ['Текущая раскладка поля, история отмены и таймер', 'Локальные настройки: попап/боковая панель, значок напоминания, язык и статус обучения'],
+                    s3h: '3. Синхронизация Chrome (chrome.storage.sync)',
+                    s3p: 'Если включена синхронизация Chrome, выбранная тема, сложность, звук и месячные рекорды синхронизируются через <code>chrome.storage.sync</code> исключительно в вашем аккаунте Google. Разработчик и третьи лица не имеют доступа к этим данным.',
+                    s4h: '4. Используемые разрешения',
+                    s4l: [
+                        '<code>sidePanel</code> — Открытие на боковой панели и переключение с всплывающим окном.',
+                        '<code>storage</code> — Сохранение локального черновика, настроек и синхронизируемых рекордов.',
+                        '<code>contextMenus</code> — Контекстное меню на значке расширения.',
+                        '<code>alarms</code> — Автообновление ежедневного значка в полночь.',
+                    ],
+                    s5h: '5. Удаление данных',
+                    s5p: 'Удаление расширения стирает локальные данные. Синхронизированные данные можно удалить в настройках Chrome Sync.',
+                    s6h: '6. Контакты и поддержка',
+                    s6p: 'По любым вопросам создайте обращение в репозитории проекта:',
+                    footer: 'Календарь-пазл — бесплатное офлайн-расширение Chrome без отслеживания.',
+                },
+                uk: {
+                    app: 'Календар-пазл · Розширення Chrome',
+                    title: 'Політика конфіденційності',
+                    updated: 'Чинна з: 28 листопада 2026 р.',
+                    langLabel: 'Мова',
+                    pills: ['Без збору даних', 'Без мережевих запитів', 'Нуль дозволів host', 'Без реклами й трекінгу'],
+                    s1h: '1. Огляд',
+                    s1p: 'Календар-пазл — безкоштовне офлайн-розширення для Google Chrome. Ми не збираємо, не передаємо й не продаємо персональні дані, історію перегляду, вміст сайтів чи телеметрію. Зовнішні запити та дозволи host відсутні.',
+                    s2h: '2. Локальне сховище',
+                    s2p: 'Для збереження гри на пристрої використовуються лише неперсональні ігрові дані у <code>chrome.storage.local</code> та <code>localStorage</code>:',
+                    s2l: ['Поточна дошка, історія скасування та таймер', 'Налаштування пристрою: вікно/бічна панель, значок нагадування, мова та статус навчання'],
+                    s3h: '3. Синхронізація Chrome (chrome.storage.sync)',
+                    s3p: 'За увімкненої синхронізації Chrome тема, складність, звук і місячні рекорди синхронізуються через <code>chrome.storage.sync</code> виключно у вашому обліковому записі Google без доступу розробника чи третіх сторін.',
+                    s4h: '4. Використані дозволи',
+                    s4l: [
+                        '<code>sidePanel</code> — Робота на бічній панелі та перемикання зі спливним вікном.',
+                        '<code>storage</code> — Збереження локальних чернеток, налаштувань і рекордів.',
+                        '<code>contextMenus</code> — Швидке меню правої кнопки на піктограмі розширення.',
+                        '<code>alarms</code> — Оновлення щоденного значка опівночі.',
+                    ],
+                    s5h: '5. Видалення даних',
+                    s5p: 'Видалення розширення очищує локальні дані. Синхронізовані дані можна видалити в налаштуваннях Chrome Sync.',
+                    s6h: '6. Контакти та підтримка',
+                    s6p: 'Із запитаннями звертайтеся через Issues репозиторію проєкту:',
+                    footer: 'Календар-пазл — безкоштовне офлайн-розширення Chrome без відстеження.',
+                },
+                nl: {
+                    app: 'Kalenderpuzzel · Chrome-extensie',
+                    title: 'Privacybeleid',
+                    updated: 'Ingangsdatum: 28 november 2026',
+                    langLabel: 'Taal',
+                    pills: ['Geen gegevensverzameling', 'Geen netwerkverzoeken', 'Geen host-rechten', 'Geen reclame'],
+                    s1h: '1. Overzicht',
+                    s1p: 'Kalenderpuzzel is een gratis offline extensie voor Google Chrome. Wij verzamelen, verzenden of delen geen persoonsgegevens, browsegeschiedenis, webinhoud of telemetrie. Er zijn nul externe netwerkverzoeken en nul host-machtigingen.',
+                    s2h: '2. Lokale opslag',
+                    s2p: 'Op uw apparaat worden via <code>chrome.storage.local</code> en <code>localStorage</code> uitsluitend niet-persoonlijke spelgegevens opgeslagen:',
+                    s2l: ['Lopend bord, ongedaan-maken-geschiedenis en timer', 'Apparaatvoorkeuren: pop-up/zijpaneel, badge-herinnering, taal en tutorialstatus'],
+                    s3h: '3. Chrome Sync (chrome.storage.sync)',
+                    s3p: 'Als Chrome Sync actief is, worden thema, moeilijkheid, geluid en maandrecords via <code>chrome.storage.sync</code> uitsluitend binnen uw eigen Google-account gesynchroniseerd.',
+                    s4h: '4. Gebruikte machtigingen',
+                    s4l: [
+                        '<code>sidePanel</code> — Openen in het zijpaneel en wisselen met de pop-up.',
+                        '<code>storage</code> — Opslaan van voortgang, voorkeuren en gesynchroniseerde records.',
+                        '<code>contextMenus</code> — Rechtermuisklik-menu op het extensiepictogram.',
+                        '<code>alarms</code> — Automatisch verversen van de dagelijkse badge om middernacht.',
+                    ],
+                    s5h: '5. Gegevens verwijderen',
+                    s5p: 'Door de extensie te verwijderen worden lokale gegevens gewist. Gesynchroniseerde gegevens wist u via Chrome Sync.',
+                    s6h: '6. Contact & ondersteuning',
+                    s6p: 'Heeft u vragen? Open een issue in de projectrepository:',
+                    footer: 'Kalenderpuzzel — Gratis, offline Chrome-extensie zonder tracking.',
+                },
+                pl: {
+                    app: 'Kalendarz Puzzle · Rozszerzenie Chrome',
+                    title: 'Polityka prywatności',
+                    updated: 'Data wejścia w życie: 28 listopada 2026',
+                    langLabel: 'Język',
+                    pills: ['Brak zbierania danych', 'Zero żądań sieciowych', 'Zero uprawnień hosta', 'Bez reklam i śledzenia'],
+                    s1h: '1. Informacje ogólne',
+                    s1p: 'Kalendarz Puzzle to darmowe rozszerzenie offline dla Google Chrome. Nie zbieramy, nie przesyłamy ani nie sprzedajemy danych osobowych, historii przeglądania, treści stron ani telemetrii. Rozszerzenie nie wykonuje zewnętrznych połączeń sieciowych i nie wymaga uprawnień hosta.',
+                    s2h: '2. Pamięć lokalna',
+                    s2p: 'Na urządzeniu zapisywane są wyłącznie nieosobowe dane gry w <code>chrome.storage.local</code> i <code>localStorage</code>:',
+                    s2l: ['Bieżąca plansza, historia cofania i stoper', 'Ustawienia lokalne: tryb pop-up/panel boczny, odznaka przypomnienia, język i stan samouczka'],
+                    s3h: '3. Synchronizacja Chrome (chrome.storage.sync)',
+                    s3p: 'Przy włączonym Chrome Sync motyw, poziom trudności, dźwięk oraz miesięczne rekordy są synchronizowane przez <code>chrome.storage.sync</code> wyłącznie na Twoim koncie Google bez dostępu twórcy ani osób trzecich.',
+                    s4h: '4. Używane uprawnienia',
+                    s4l: [
+                        '<code>sidePanel</code> — Otwieranie w panelu bocznym i przełączanie z oknem pop-up.',
+                        '<code>storage</code> — Zapis lokalnych postępów, preferencji i zsynchronizowanych rekordów.',
+                        '<code>contextMenus</code> — Menu kontekstowe ikony rozszerzenia.',
+                        '<code>alarms</code> — Automatyczne odświeżanie dziennej odznaki o północy.',
+                    ],
+                    s5h: '5. Usuwanie danych',
+                    s5p: 'Odinstalowanie rozszerzenia usuwa dane lokalne. Dane zsynchronizowane można usunąć w ustawieniach Chrome Sync.',
+                    s6h: '6. Kontakt i wsparcie',
+                    s6p: 'W razie pytań otwórz zgłoszenie (Issue) w repozytorium projektu:',
+                    footer: 'Kalendarz Puzzle — Darmowe rozszerzenie Chrome offline bez śledzenia.',
+                },
+                tr: {
+                    app: 'Takvim Bulmacası · Chrome Uzantısı',
+                    title: 'Gizlilik Politikası',
+                    updated: 'Yürürlük tarihi: 28 Kasım 2026',
+                    langLabel: 'Dil',
+                    pills: ['Veri Toplama Yok', 'Ağ İsteği Yok', 'Host İzni Yok', 'Reklam ve Takip Yok'],
+                    s1h: '1. Genel Bakış',
+                    s1p: 'Takvim Bulmacası, Google Chrome için ücretsiz ve çevrimdışı bir uzantıdır. Kişisel bilgi, tarama geçmişi, web sayfası içeriği, analiz veya telemetri toplamaz, iletmez ve paylaşmaz. Dış ağ isteği yapmaz ve host izni istemez.',
+                    s2h: '2. Yerel Depolama',
+                    s2p: 'Cihazınızdaki oyun durumunu korumak için yalnızca kişisel olmayan oyun verileri <code>chrome.storage.local</code> ve <code>localStorage</code> içinde saklanır:',
+                    s2l: ['Devam eden tahta, geri alma geçmişi ve zamanlayıcı', 'Cihaz ayarları: açılır pencere/yan panel modu, günlük rozet, dil ve öğretici durumu'],
+                    s3h: '3. Chrome Eşitleme (chrome.storage.sync)',
+                    s3p: 'Chrome Sync açıksa tema, zorluk, ses ayarı ve aylık kayıtlar yalnızca kendi Google hesabınız üzerinden <code>chrome.storage.sync</code> ile eşitlenir. Geliştirici veya üçüncü taraflar bu verilere erişemez.',
+                    s4h: '4. Kullanılan İzinler',
+                    s4l: [
+                        '<code>sidePanel</code> — Yan panelde açma ve açılır pencereyle geçiş.',
+                        '<code>storage</code> — Yerel taslaklar, tercihler ve eşitlenen kayıtlar.',
+                        '<code>contextMenus</code> — Uzantı simgesi sağ tık menüsü.',
+                        '<code>alarms</code> — Gece yarısı günlük hatırlatma rozetini yenileme.',
+                    ],
+                    s5h: '5. Verileri Silme',
+                    s5p: 'Uzantıyı kaldırdığınızda yerel veriler silinir. Eşitlenen verileri Chrome Sync ayarlarından dilediğiniz zaman temizleyebilirsiniz.',
+                    s6h: '6. İletişim ve Destek',
+                    s6p: 'Sorularınız için proje deposunda bir Issue açabilirsiniz:',
+                    footer: 'Takvim Bulmacası — Ücretsiz, çevrimdışı, takipsiz Chrome uzantısı.',
+                },
+                vi: {
+                    app: 'Xếp Hình Lịch · Tiện ích Chrome',
+                    title: 'Chính sách quyền riêng tư',
+                    updated: 'Ngày hiệu lực: 28/11/2026',
+                    langLabel: 'Ngôn ngữ',
+                    pills: ['Không thu thập dữ liệu', 'Không gọi mạng ngoài', 'Không quyền host', 'Không quảng cáo'],
+                    s1h: '1. Tổng quan',
+                    s1p: 'Xếp Hình Lịch là tiện ích miễn phí và hoạt động ngoại tuyến trên Google Chrome. Chúng tôi không thu thập, truyền tải, bán hay chia sẻ dữ liệu cá nhân, lịch sử duyệt web, nội dung trang web hay số liệu phân tích. Tiện ích không gửi yêu cầu mạng ngoài và không khai báo quyền host.',
+                    s2h: '2. Lưu trữ cục bộ',
+                    s2p: 'Để giữ tiến độ chơi trên thiết bị, tiện ích chỉ lưu dữ liệu trò chơi phi cá nhân bằng <code>chrome.storage.local</code> và <code>localStorage</code>:',
+                    s2l: ['Bàn cờ đang chơi, lịch sử hoàn tác và thời gian', 'Tùy chọn thiết bị: chế độ pop-up/bảng bên, huy hiệu nhắc nhở, ngôn ngữ và trạng thái hướng dẫn'],
+                    s3h: '3. Đồng bộ Chrome (chrome.storage.sync)',
+                    s3p: 'Nếu bật Chrome Sync, chủ đề, độ khó, âm thanh và thành tích hằng tháng được đồng bộ qua <code>chrome.storage.sync</code> trong chính tài khoản Google của bạn. Nhà phát triển và bên thứ ba không thể truy cập.',
+                    s4h: '4. Các quyền sử dụng',
+                    s4l: [
+                        '<code>sidePanel</code> — Mở trên Bảng bên và chuyển đổi qua lại với pop-up.',
+                        '<code>storage</code> — Lưu bản nháp, tùy chọn và thành tích đồng bộ.',
+                        '<code>contextMenus</code> — Menu chuột phải trên biểu tượng tiện ích.',
+                        '<code>alarms</code> — Cập nhật huy hiệu nhắc nhở khi sang ngày mới.',
+                    ],
+                    s5h: '5. Xóa dữ liệu',
+                    s5p: 'Gỡ cài đặt tiện ích sẽ xóa toàn bộ dữ liệu cục bộ. Dữ liệu đồng bộ có thể xóa bất cứ lúc nào trong cài đặt Chrome Sync.',
+                    s6h: '6. Liên hệ & Hỗ trợ',
+                    s6p: 'Nếu có câu hỏi, vui lòng mở Issue trên kho mã nguồn dự án:',
+                    footer: 'Xếp Hình Lịch — Tiện ích Chrome miễn phí, ngoại tuyến, không theo dõi.',
+                },
+                th: {
+                    app: 'ปริศนาปฏิทิน · ส่วนขยาย Chrome',
+                    title: 'นโยบายความเป็นส่วนตัว',
+                    updated: 'มีผลบังคับใช้: 28 พฤศจิกายน 2026',
+                    langLabel: 'ภาษา',
+                    pills: ['ไม่เก็บข้อมูลส่วนตัว', 'ไม่เชื่อมต่อเครือข่ายภายนอก', 'ไม่ขอสิทธิ์ host', 'ไม่มีโฆษณาและตัวติดตาม'],
+                    s1h: '1. ภาพรวม',
+                    s1p: 'ปริศนาปฏิทินเป็นส่วนขยาย Chrome ฟรีที่ทำงานแบบออฟไลน์ทั้งหมด เราไม่เก็บ ส่ง ขาย หรือแบ่งปันข้อมูลส่วนบุคคล ประวัติการท่องเว็บ เนื้อหาหน้าเว็บ หรือข้อมูลวิเคราะห์ใดๆ และไม่มีการขอสิทธิ์ host',
+                    s2h: '2. การจัดเก็บในเครื่อง',
+                    s2p: 'ส่วนขยายจัดเก็บเฉพาะข้อมูลสถานะเกมที่ไม่ระบุตัวตนไว้ในเครื่องด้วย <code>chrome.storage.local</code> และ <code>localStorage</code>:',
+                    s2l: ['กระดานที่กำลังเล่น ประวัติย้อนกลับ และตัวจับเวลา', 'การตั้งค่าในเครื่อง: โหมดป๊อปอัป/แผงด้านข้าง ป้ายแจ้งเตือน ภาษา และสถานะบทแนะนำ'],
+                    s3h: '3. การซิงค์ผ่านบัญชี Chrome (chrome.storage.sync)',
+                    s3p: 'หากเปิดใช้ Chrome Sync ระบบจะซิงค์ธีม ระดับความยาก เสียง และสถิติรายเดือนผ่าน <code>chrome.storage.sync</code> ภายใต้บัญชี Google ของคุณเองเท่านั้น นักพัฒนาและบุคคลที่สามไม่สามารถเข้าถึงได้',
+                    s4h: '4. สิทธิ์ที่ใช้',
+                    s4l: [
+                        '<code>sidePanel</code> — เปิดในแผงด้านข้างและสลับกับป๊อปอัป',
+                        '<code>storage</code> — บันทึกสถานะเกม การตั้งค่า และสถิติที่ซิงค์',
+                        '<code>contextMenus</code> — เมนูคลิกขวาบนไอคอนส่วนขยาย',
+                        '<code>alarms</code> — อัปเดตป้ายแจ้งเตือนเมื่อขึ้นวันใหม่',
+                    ],
+                    s5h: '5. การลบข้อมูล',
+                    s5p: 'การถอนการติดตั้งส่วนขยายจะลบข้อมูลในเครื่องทั้งหมด และคุณสามารถลบข้อมูลที่ซิงค์ได้ตลอดเวลาในการตั้งค่า Chrome Sync',
+                    s6h: '6. ติดต่อและช่วยเหลือ',
+                    s6p: 'หากมีคำถาม โปรดเปิด Issue ในคลังโครงการ:',
+                    footer: 'ปริศนาปฏิทิน — ส่วนขยาย Chrome ฟรี ออฟไลน์ ไม่มีการติดตาม',
+                },
+                id: {
+                    app: 'Teka-teki Kalender · Ekstensi Chrome',
+                    title: 'Kebijakan Privasi',
+                    updated: 'Berlaku sejak: 28 November 2026',
+                    langLabel: 'Bahasa',
+                    pills: ['Tanpa Pengumpulan Data', 'Nol Permintaan Jaringan', 'Nol Izin Host', 'Tanpa Iklan & Pelacakan'],
+                    s1h: '1. Ringkasan',
+                    s1p: 'Teka-teki Kalender adalah ekstensi Chrome gratis dan offline. Kami tidak mengumpulkan, mengirim, menjual, atau membagikan data pribadi, riwayat penjelajahan, konten halaman web, maupun telemetri. Ekstensi ini tidak melakukan panggilan jaringan eksternal dan tidak memerlukan izin host.',
+                    s2h: '2. Penyimpanan Lokal',
+                    s2p: 'Untuk menyimpan progres di perangkat, hanya data permainan non-pribadi yang disimpan secara lokal menggunakan <code>chrome.storage.local</code> dan <code>localStorage</code>:',
+                    s2l: ['Papan yang sedang dimainkan, riwayat urungkan, dan pengatur waktu', 'Preferensi perangkat: mode pop-up/panel samping, lencana pengingat, bahasa, dan status tutorial'],
+                    s3h: '3. Sinkronisasi Chrome (chrome.storage.sync)',
+                    s3p: 'Jika Chrome Sync aktif, tema, tingkat kesulitan, audio, dan rekor bulanan disinkronkan melalui <code>chrome.storage.sync</code> khusus di akun Google Anda sendiri tanpa akses pengembang atau pihak ketiga.',
+                    s4h: '4. Izin yang Digunakan',
+                    s4l: [
+                        '<code>sidePanel</code> — Membuka di Panel Samping dan beralih dengan pop-up.',
+                        '<code>storage</code> — Menyimpan draf lokal, preferensi, dan rekor tersinkron.',
+                        '<code>contextMenus</code> — Menu klik kanan pada ikon ekstensi.',
+                        '<code>alarms</code> — Memperbarui lencana pengingat harian saat berganti hari.',
+                    ],
+                    s5h: '5. Menghapus Data',
+                    s5p: 'Menghapus instalasi ekstensi akan menghapus seluruh data lokal. Data sinkronisasi dapat dihapus kapan saja melalui pengaturan Chrome Sync.',
+                    s6h: '6. Kontak & Dukungan',
+                    s6p: 'Jika ada pertanyaan, silakan buka Issue di repositori proyek:',
+                    footer: 'Teka-teki Kalender — Ekstensi Chrome gratis, offline, tanpa pelacakan.',
+                },
+                ms: {
+                    app: 'Teka-teki Kalendar · Sambungan Chrome',
+                    title: 'Dasar Privasi',
+                    updated: 'Berkuat kuasa: 28 November 2026',
+                    langLabel: 'Bahasa',
+                    pills: ['Tiada Pengumpulan Data', 'Sifar Permintaan Rangkaian', 'Sifar Kebenaran Host', 'Tiada Iklan'],
+                    s1h: '1. Gambaran Keseluruhan',
+                    s1p: 'Teka-teki Kalendar ialah sambungan Chrome percuma dan luar talian. Kami tidak mengumpul, menghantar, menjual atau berkongsi data peribadi, sejarah pelayaran, kandungan halaman web atau telemetri. Tiada permintaan rangkaian luar dan tiada kebenaran host.',
+                    s2h: '2. Storan Tempatan',
+                    s2p: 'Hanya data permainan bukan peribadi disimpan secara setempat menggunakan <code>chrome.storage.local</code> dan <code>localStorage</code>:',
+                    s2l: ['Papan semasa, sejarah buat asal dan pemasa', 'Tetapan peranti: mod pop-up/panel sisi, lencana peringatan, bahasa dan status tutorial'],
+                    s3h: '3. Penyegerakan Chrome (chrome.storage.sync)',
+                    s3p: 'Jika Chrome Sync diaktifkan, tema, tahap kesukaran, bunyi dan rekod bulanan disegerakkan melalui <code>chrome.storage.sync</code> dalam akaun Google anda sendiri tanpa akses pembangun atau pihak ketiga.',
+                    s4h: '4. Kebenaran Digunakan',
+                    s4l: [
+                        '<code>sidePanel</code> — Membuka Panel Sisi dan bertukar dengan pop-up.',
+                        '<code>storage</code> — Menyimpan draf setempat, tetapan dan rekod segerak.',
+                        '<code>contextMenus</code> — Menu klik kanan pada ikon sambungan.',
+                        '<code>alarms</code> — Mengemas kini lencana peringatan harian pada tengah malam.',
+                    ],
+                    s5h: '5. Memadam Data',
+                    s5p: 'Menyahpasang sambungan akan memadam data setempat. Data segerak boleh dipadam pada bila-bila masa melalui tetapan Chrome Sync.',
+                    s6h: '6. Hubungi & Sokongan',
+                    s6p: 'Untuk sebarang pertanyaan, sila buka Issue di repositori projek:',
+                    footer: 'Teka-teki Kalendar — Sambungan Chrome percuma, luar talian, tanpa penjejakan.',
+                },
+                hi: {
+                    app: 'कैलेंडर पहेली · Chrome एक्सटेंशन',
+                    title: 'गोपनीयता नीति',
+                    updated: 'प्रभावी तिथि: 28 नवंबर 2026',
+                    langLabel: 'भाषा',
+                    pills: ['कोई डेटा संग्रह नहीं', 'शून्य नेटवर्क अनुरोध', 'शून्य host अनुमति', 'कोई विज्ञापन नहीं'],
+                    s1h: '1. अवलोकन',
+                    s1p: 'कैलेंडर पहेली Google Chrome के लिए एक मुफ़्त, ऑफ़लाइन एक्सटेंशन है। हम कोई व्यक्तिगत जानकारी, ब्राउज़िंग इतिहास, वेबपेज सामग्री या टेलीमेट्री एकत्र, प्रसारित या साझा नहीं करते। यह कोई बाहरी नेटवर्क अनुरोध नहीं करता और कोई host अनुमति नहीं लेता।',
+                    s2h: '2. स्थानीय संग्रहण',
+                    s2p: 'आपके डिवाइस पर गेम की स्थिति सहेजने के लिए केवल गैर-व्यक्तिगत गेम डेटा <code>chrome.storage.local</code> और <code>localStorage</code> में रखा जाता है:',
+                    s2l: ['अधूरा बोर्ड, अनडू इतिहास और टाइमर ड्राफ़्ट', 'डिवाइस सेटिंग्स: पॉपअप/साइड पैनल मोड, रिमाइंडर बैज, भाषा और ट्यूटोरियल स्थिति'],
+                    s3h: '3. Chrome सिंक (chrome.storage.sync)',
+                    s3p: 'Chrome Sync चालू होने पर थीम, कठिनाई, ध्वनि सेटिंग और मासिक रिकॉर्ड केवल आपके अपने Google खाते के माध्यम से <code>chrome.storage.sync</code> द्वारा सिंक होते हैं। डेवलपर या किसी तृतीय पक्ष की इन तक कोई पहुँच नहीं है।',
+                    s4h: '4. प्रयुक्त अनुमतियाँ',
+                    s4l: [
+                        '<code>sidePanel</code> — साइड पैनल में खोलने और पॉपअप के बीच स्विच करने हेतु।',
+                        '<code>storage</code> — स्थानीय ड्राफ़्ट, प्राथमिकताएँ और सिंक रिकॉर्ड सहेजने हेतु।',
+                        '<code>contextMenus</code> — एक्सटेंशन आइकन के राइट-क्लिक मेन्यू हेतु।',
+                        '<code>alarms</code> — मध्यरात्रि में दैनिक रिमाइंडर बैज रीफ़्रेश करने हेतु।',
+                    ],
+                    s5h: '5. डेटा हटाना',
+                    s5p: 'एक्सटेंशन अनइंस्टॉल करने पर स्थानीय डेटा हट जाता है। सिंक डेटा Chrome Sync सेटिंग्स से कभी भी मिटाया जा सकता है।',
+                    s6h: '6. संपर्क और सहायता',
+                    s6p: 'किसी भी प्रश्न के लिए कृपया प्रोजेक्ट रिपॉज़िटरी में Issue खोलें:',
+                    footer: 'कैलेंडर पहेली — मुफ़्त, ऑफ़लाइन, शून्य-ट्रैकिंग Chrome एक्सटेंशन।',
+                },
+                ar: {
+                    app: 'أحجية التقويم · إضافة Chrome',
+                    title: 'سياسة الخصوصية',
+                    updated: 'تاريخ السريان: 28 نوفمبر 2026',
+                    langLabel: 'اللغة',
+                    pills: ['لا جمع للبيانات', 'صفر طلبات شبكة', 'صفر أذونات host', 'بلا إعلانات أو تتبع'],
+                    s1h: '1. نظرة عامة',
+                    s1p: '«أحجية التقويم» إضافة مجانية تعمل دون اتصال بالإنترنت لمتصفح Google Chrome. نحن لا نجمع أو ننقل أو نبيع أو نشارك أي بيانات شخصية أو سجل تصفح أو محتوى صفحات ويب أو قياسات استخدام. لا تُجري الإضافة أي طلبات شبكة خارجية ولا تطلب أي أذونات host.',
+                    s2h: '2. التخزين المحلي',
+                    s2p: 'لحفظ تقدم اللعب على جهازك، تُخزَّن بيانات لعبة غير شخصية محلياً فقط باستخدام <code>chrome.storage.local</code> و<code>localStorage</code>:',
+                    s2l: ['اللوحة الجارية، سجل التراجع، والمؤقت المؤقت', 'تفضيلات الجهاز: النافذة المنبثقة/اللوحة الجانبية، شارة التذكير اليومي، اللغة، وحالة الشرح'],
+                    s3h: '3. المزامنة عبر حساب Chrome (chrome.storage.sync)',
+                    s3p: 'عند تفعيل مزامنة Chrome، تتم مزامنة السمة ومستوى الصعوبة وإعداد الصوت والسجلات الشهرية عبر <code>chrome.storage.sync</code> داخل حساب Google الخاص بك فقط، دون أي وصول للمطور أو أي طرف ثالث.',
+                    s4h: '4. الأذونات المستخدمة',
+                    s4l: [
+                        '<code>sidePanel</code> — لفتح اللعبة في اللوحة الجانبية والتبديل مع النافذة المنبثقة.',
+                        '<code>storage</code> — لحفظ المسودات المحلية والتفضيلات والسجلات المتزامنة.',
+                        '<code>contextMenus</code> — لإضافة قائمة النقر الأيمن على أيقونة الإضافة.',
+                        '<code>alarms</code> — لتحديث شارة التذكير اليومي تلقائياً عند منتصف الليل.',
+                    ],
+                    s5h: '5. حذف بياناتك',
+                    s5p: 'إلغاء تثبيت الإضافة يزيل جميع البيانات المحلية. كما يمكنك مسح البيانات المتزامنة في أي وقت من إعدادات Chrome Sync.',
+                    s6h: '6. التواصل والدعم',
+                    s6p: 'لأي استفسار يرجى فتح Issue في مستودع المشروع:',
+                    footer: 'أحجية التقويم — إضافة Chrome مجانية، دون اتصال، وبلا تتبع.',
+                },
+                sv: {
+                    app: 'Kalenderpussel · Chrome-tillägg',
+                    title: 'Integritetspolicy',
+                    updated: 'Gäller från: 28 november 2026',
+                    langLabel: 'Språk',
+                    pills: ['Ingen datainsamling', 'Noll nätverksanrop', 'Noll host-behörighet', 'Ingen reklam'],
+                    s1h: '1. Översikt',
+                    s1p: 'Kalenderpussel är ett gratis offlinetillägg för Google Chrome. Vi samlar inte in, överför, säljer eller delar personuppgifter, webbhistorik, sidinnehåll eller telemetri. Tillägget gör inga externa nätverksanrop och begär inga host-behörigheter.',
+                    s2h: '2. Lokal lagring',
+                    s2p: 'Endast icke-personlig spelstatus sparas lokalt via <code>chrome.storage.local</code> och <code>localStorage</code>:',
+                    s2l: ['Pågående bräde, ångra-historik och timer', 'Enhetsval: popup/sidopanel, påminnelsebricka, språk och guidestatus'],
+                    s3h: '3. Chrome-synkronisering (chrome.storage.sync)',
+                    s3p: 'Med Chrome Sync aktiverat synkas tema, svårighetsgrad, ljud och månadsrekord via <code>chrome.storage.sync</code> enbart inom ditt eget Google-konto.',
+                    s4h: '4. Behörigheter',
+                    s4l: [
+                        '<code>sidePanel</code> — Öppnar sidopanelen och växlar mellan popup och sidopanel.',
+                        '<code>storage</code> — Sparar utkast, inställningar och synkade rekord.',
+                        '<code>contextMenus</code> — Högerklicksmeny på tilläggsikonen.',
+                        '<code>alarms</code> — Uppdaterar påminnelsebrickan vid midnatt.',
+                    ],
+                    s5h: '5. Radera data',
+                    s5p: 'Avinstallation tar bort all lokal data. Synkad data kan raderas när som helst i inställningarna för Chrome Sync.',
+                    s6h: '6. Kontakt och support',
+                    s6p: 'Vid frågor, öppna gärna ett ärende (Issue) i projektets arkiv:',
+                    footer: 'Kalenderpussel — Gratis, offline Chrome-tillägg utan spårning.',
+                },
+                da: {
+                    app: 'Kalenderpuslespil · Chrome-udvidelse',
+                    title: 'Privatlivspolitik',
+                    updated: 'Ikrafttrædelsesdato: 28. november 2026',
+                    langLabel: 'Sprog',
+                    pills: ['Ingen dataindsamling', 'Nul netværkskald', 'Nul host-tilladelser', 'Ingen reklamer'],
+                    s1h: '1. Overblik',
+                    s1p: 'Kalenderpuslespil er en gratis offline-udvidelse til Google Chrome. Vi indsamler, overfører, sælger eller deler ikke persondata, browserhistorik, sideindhold eller telemetri. Der foretages nul eksterne netværkskald og nul host-tilladelser.',
+                    s2h: '2. Lokal lagring',
+                    s2p: 'Kun ikke-personlige spildata gemmes lokalt med <code>chrome.storage.local</code> og <code>localStorage</code>:',
+                    s2l: ['Igangværende bræt, fortryd-historik og timer', 'Enhedsindstillinger: pop-up/sidepanel, påmindelsesmærke, sprog og guidestatus'],
+                    s3h: '3. Chrome-synkronisering (chrome.storage.sync)',
+                    s3p: 'Når Chrome Sync er slået til, synkroniseres tema, sværhedsgrad, lyd og månedsrekorder udelukkende via <code>chrome.storage.sync</code> på din egen Google-konto.',
+                    s4h: '4. Anvendte tilladelser',
+                    s4l: [
+                        '<code>sidePanel</code> — Åbner sidepanelet og skifter med pop-up.',
+                        '<code>storage</code> — Gemmer kladder, indstillinger og synkroniserede rekorder.',
+                        '<code>contextMenus</code> — Højrekliksmenu på udvidelsesikonet.',
+                        '<code>alarms</code> — Opdaterer dagligt påmindelsesmærke ved midnat.',
+                    ],
+                    s5h: '5. Sletning af data',
+                    s5p: 'Afinstallation fjerner lokale data. Synkroniserede data kan slettes når som helst i Chrome Sync-indstillingerne.',
+                    s6h: '6. Kontakt og support',
+                    s6p: 'Har du spørgsmål, kan du oprette en Issue i projektets repository:',
+                    footer: 'Kalenderpuslespil — Gratis, offline Chrome-udvidelse uden sporing.',
+                },
+                fi: {
+                    app: 'Kalenteripulma · Chrome-laajennus',
+                    title: 'Tietosuojakäytäntö',
+                    updated: 'Voimassa alkaen: 28.11.2026',
+                    langLabel: 'Kieli',
+                    pills: ['Ei tiedonkeruuta', 'Ei verkkopyyntöjä', 'Ei host-oikeuksia', 'Ei mainoksia'],
+                    s1h: '1. Yleiskatsaus',
+                    s1p: 'Kalenteripulma on maksuton, täysin offline-tilassa toimiva Google Chrome -laajennus. Emme kerää, lähetä, myy tai jaa henkilötietoja, selaushistoriaa, verkkosisältöä tai telemetriaa. Ulkoisia verkkopyyntöjä tai host-oikeuksia ei käytetä.',
+                    s2h: '2. Paikallinen tallennus',
+                    s2p: 'Laitteelle tallennetaan vain ei-henkilökohtainen pelitila käyttäen <code>chrome.storage.local</code>- ja <code>localStorage</code>-tallennusta:',
+                    s2l: ['Keskeneräinen lauta, kumoushistoria ja ajastin', 'Laiteasetukset: ponnahdusikkuna/sivupaneeli, muistutusmerkki, kieli ja opastuksen tila'],
+                    s3h: '3. Chrome-synkronointi (chrome.storage.sync)',
+                    s3p: 'Jos Chrome Sync on käytössä, teema, vaikeustaso, äänet ja kuukausiennätykset synkronoituvat <code>chrome.storage.sync</code>-palvelulla vain oman Google-tilisi sisällä.',
+                    s4h: '4. Käytetyt oikeudet',
+                    s4l: [
+                        '<code>sidePanel</code> — Sivupaneelin avaaminen ja tilan vaihto.',
+                        '<code>storage</code> — Luonnosten, asetusten ja synkronoitujen tulosten tallennus.',
+                        '<code>contextMenus</code> — Hiiren oikean painikkeen valikko kuvakkeessa.',
+                        '<code>alarms</code> — Päivittäisen muistutusmerkin päivitys keskiyöllä.',
+                    ],
+                    s5h: '5. Tietojen poistaminen',
+                    s5p: 'Laajennuksen poistaminen poistaa paikalliset tiedot. Synkronoidut tiedot voi tyhjentää Chrome Sync -asetuksista.',
+                    s6h: '6. Yhteystiedot ja tuki',
+                    s6p: 'Kysymyksissä voit avata Issuen projektin koodivarastossa:',
+                    footer: 'Kalenteripulma — Ilmainen offline Chrome-laajennus ilman seurantaa.',
+                },
+                cs: {
+                    app: 'Kalendářové puzzle · Rozšíření Chrome',
+                    title: 'Zásady ochrany soukromí',
+                    updated: 'Účinnost od: 28. listopadu 2026',
+                    langLabel: 'Jazyk',
+                    pills: ['Žádný sběr dat', 'Nula síťových dotazů', 'Nula host oprávnění', 'Bez reklam'],
+                    s1h: '1. Přehled',
+                    s1p: 'Kalendářové puzzle je bezplatné offline rozšíření pro Google Chrome. Neshromažďujeme, nepřenášíme ani neprodáváme žádné osobní údaje, historii prohlížení, obsah stránek ani telemetrii. Rozšíření neposílá externí síťové požadavky a nevyžaduje host oprávnění.',
+                    s2h: '2. Místní úložiště',
+                    s2p: 'V zařízení se pomocí <code>chrome.storage.local</code> a <code>localStorage</code> ukládají pouze neosobní herní data:',
+                    s2l: ['Rozehraná deska, historie kroků zpět a časovač', 'Místní nastavení: režim pop-up/boční panel, odznak připomínky, jazyk a stav výuky'],
+                    s3h: '3. Synchronizace Chrome (chrome.storage.sync)',
+                    s3p: 'Pokud máte zapnutý Chrome Sync, motiv, obtížnost, zvuk a měsíční rekordy se synchronizují přes <code>chrome.storage.sync</code> výhradně ve vašem účtu Google bez přístupu vývojáře či třetích stran.',
+                    s4h: '4. Použitá oprávnění',
+                    s4l: [
+                        '<code>sidePanel</code> — Otevření v bočním panelu a přepínání s pop-up oknem.',
+                        '<code>storage</code> — Ukládání rozehraných her, předvoleb a rekordů.',
+                        '<code>contextMenus</code> — Rychlá nabídka po kliknutí pravým tlačítkem na ikonu.',
+                        '<code>alarms</code> — Půlnoční aktualizace denního odznaku.',
+                    ],
+                    s5h: '5. Smazání dat',
+                    s5p: 'Odinstalováním rozšíření odstraníte místní data. Synchronizovaná data lze kdykoli vymazat v nastavení Chrome Sync.',
+                    s6h: '6. Kontakt a podpora',
+                    s6p: 'V případě dotazů otevřete Issue v repozitáři projektu:',
+                    footer: 'Kalendářové puzzle — Bezplatné offline rozšíření Chrome bez sledování.',
+                },
+                el: {
+                    app: 'Παζλ Ημερολογίου · Επέκταση Chrome',
+                    title: 'Πολιτική απορρήτου',
+                    updated: 'Ημερομηνία ισχύος: 28 Νοεμβρίου 2026',
+                    langLabel: 'Γλώσσα',
+                    pills: ['Καμία συλλογή δεδομένων', 'Μηδέν αιτήματα δικτύου', 'Μηδέν δικαιώματα host', 'Χωρίς διαφημίσεις'],
+                    s1h: '1. Επισκόπηση',
+                    s1p: 'Το Παζλ Ημερολογίου είναι μια δωρεάν επέκταση εκτός σύνδεσης για το Google Chrome. Δεν συλλέγουμε, μεταδίδουμε ή κοινοποιούμε προσωπικά δεδομένα, ιστορικό περιήγησης, περιεχόμενο σελίδων ή τηλεμετρία. Δεν γίνονται εξωτερικά αιτήματα δικτύου και δεν ζητούνται δικαιώματα host.',
+                    s2h: '2. Τοπική αποθήκευση',
+                    s2p: 'Στη συσκευή αποθηκεύονται μόνο μη προσωπικά δεδομένα παιχνιδιού μέσω <code>chrome.storage.local</code> και <code>localStorage</code>:',
+                    s2l: ['Τρέχων πίνακας, ιστορικό αναίρεσης και χρονόμετρο', 'Τοπικές ρυθμίσεις: popup/πλαϊνός πίνακας, σήμα υπενθύμισης, γλώσσα και κατάσταση οδηγού'],
+                    s3h: '3. Συγχρονισμός Chrome (chrome.storage.sync)',
+                    s3p: 'Με ενεργό το Chrome Sync, το θέμα, η δυσκολία, ο ήχος και τα μηνιαία ρεκόρ συγχρονίζονται μέσω <code>chrome.storage.sync</code> αποκλειστικά στον δικό σας λογαριασμό Google.',
+                    s4h: '4. Δικαιώματα που χρησιμοποιούνται',
+                    s4l: [
+                        '<code>sidePanel</code> — Άνοιγμα στον πλαϊνό πίνακα και εναλλαγή με το popup.',
+                        '<code>storage</code> — Αποθήκευση προόδου, προτιμήσεων και συγχρονισμένων ρεκόρ.',
+                        '<code>contextMenus</code> — Μενού δεξιού κλικ στο εικονίδιο της επέκτασης.',
+                        '<code>alarms</code> — Ανανέωση του ημερήσιου σήματος τα μεσάνυχτα.',
+                    ],
+                    s5h: '5. Διαγραφή δεδομένων',
+                    s5p: 'Η απεγκατάσταση αφαιρεί τα τοπικά δεδομένα. Τα συγχρονισμένα δεδομένα διαγράφονται από τις ρυθμίσεις του Chrome Sync.',
+                    s6h: '6. Επικοινωνία και υποστήριξη',
+                    s6p: 'Για ερωτήσεις ανοίξτε ένα Issue στο αποθετήριο του έργου:',
+                    footer: 'Παζλ Ημερολογίου — Δωρεάν, εκτός σύνδεσης επέκταση Chrome χωρίς παρακολούθηση.',
+                },
+                ro: {
+                    app: 'Puzzle Calendar · Extensie Chrome',
+                    title: 'Politică de confidențialitate',
+                    updated: 'Data intrării în vigoare: 28 noiembrie 2026',
+                    langLabel: 'Limbă',
+                    pills: ['Fără colectare de date', 'Zero cereri de rețea', 'Zero permisiuni host', 'Fără reclame'],
+                    s1h: '1. Prezentare generală',
+                    s1p: 'Puzzle Calendar este o extensie gratuită și offline pentru Google Chrome. Nu colectăm, nu transmitem, nu vindem și nu partajăm date personale, istoric de navigare, conținut web sau telemetrie. Nu există cereri externe de rețea și nici permisiuni host.',
+                    s2h: '2. Stocare locală',
+                    s2p: 'Pe dispozitiv sunt salvate doar date nepersonale de joc prin <code>chrome.storage.local</code> și <code>localStorage</code>:',
+                    s2l: ['Tabla curentă, istoricul de anulare și cronometrul', 'Preferințe locale: mod pop-up/panou lateral, insignă de memento, limbă și starea tutorialului'],
+                    s3h: '3. Sincronizare Chrome (chrome.storage.sync)',
+                    s3p: 'Dacă Chrome Sync este activ, tema, dificultatea, sunetul și recordurile lunare se sincronizează prin <code>chrome.storage.sync</code> exclusiv în propriul cont Google, fără acces pentru dezvoltator sau terți.',
+                    s4h: '4. Permisiuni utilizate',
+                    s4l: [
+                        '<code>sidePanel</code> — Deschidere în panoul lateral și comutare cu pop-up-ul.',
+                        '<code>storage</code> — Salvarea progresului local, preferințelor și recordurilor sincronizate.',
+                        '<code>contextMenus</code> — Meniu clic dreapta pe pictograma extensiei.',
+                        '<code>alarms</code> — Reîmprospătarea insignei zilnice la miezul nopții.',
+                    ],
+                    s5h: '5. Ștergerea datelor',
+                    s5p: 'Dezinstalarea elimină datele locale. Datele sincronizate pot fi șterse oricând din setările Chrome Sync.',
+                    s6h: '6. Contact și suport',
+                    s6p: 'Pentru întrebări, deschide un Issue în depozitul proiectului:',
+                    footer: 'Puzzle Calendar — Extensie Chrome gratuită, offline și fără urmărire.',
+                },
+                hu: {
+                    app: 'Naptárkirakó · Chrome-bővítmény',
+                    title: 'Adatvédelmi tájékoztató',
+                    updated: 'Hatálybalépés: 2026. november 28.',
+                    langLabel: 'Nyelv',
+                    pills: ['Nincs adatgyűjtés', 'Nulla hálózati kérés', 'Nulla host jogosultság', 'Reklámmentes'],
+                    s1h: '1. Áttekintés',
+                    s1p: 'A Naptárkirakó egy ingyenes, offline Google Chrome-bővítmény. Nem gyűjtünk, nem továbbítunk, nem értékesítünk és nem osztunk meg személyes adatokat, böngészési előzményeket, weboldal-tartalmat vagy telemetriát. A bővítmény nem indít külső hálózati kérést és nem kér host jogosultságot.',
+                    s2h: '2. Helyi tárolás',
+                    s2p: 'Az eszközön kizárólag nem személyes játékadatok tárolódnak a <code>chrome.storage.local</code> és <code>localStorage</code> használatával:',
+                    s2l: ['Folyamatban lévő tábla, visszavonási előzmények és időmérő', 'Eszközbeállítások: felugró/oldalsáv mód, napi jelvény, nyelv és oktatórész állapota'],
+                    s3h: '3. Chrome szinkronizálás (chrome.storage.sync)',
+                    s3p: 'Bekapcsolt Chrome Sync esetén a téma, nehézség, hangbeállítás és havi rekordok kizárólag a saját Google-fiókodon keresztül, a <code>chrome.storage.sync</code> használatával szinkronizálódnak.',
+                    s4h: '4. Használt jogosultságok',
+                    s4l: [
+                        '<code>sidePanel</code> — Megnyitás az oldalsávon és váltás a felugró ablakkal.',
+                        '<code>storage</code> — Helyi mentések, beállítások és szinkronizált rekordok tárolása.',
+                        '<code>contextMenus</code> — Jobb klikk menü a bővítmény ikonján.',
+                        '<code>alarms</code> — A napi emlékeztető jelvény éjféli frissítése.',
+                    ],
+                    s5h: '5. Adatok törlése',
+                    s5p: 'A bővítmény eltávolítása törli a helyi adatokat. A szinkronizált adatok bármikor törölhetők a Chrome Sync beállításaiban.',
+                    s6h: '6. Kapcsolat és támogatás',
+                    s6p: 'Kérdés esetén nyiss egy Issue-t a projekt tárhelyén:',
+                    footer: 'Naptárkirakó — Ingyenes, offline, követésmentes Chrome-bővítmény.',
+                },
+            }
+
+            const sel = document.getElementById('lang-select')
+            for (const [id, label] of LOCALES) {
+                const opt = document.createElement('option')
+                opt.value = id
+                opt.textContent = label
+                sel.appendChild(opt)
+            }
+
+            const supportHref = document.getElementById('support-link').getAttribute('href')
+
+            function resolveInitialLang() {
+                const qs = new URLSearchParams(location.search)
+                const raw = qs.get('lang')
+                if (raw && COPY[raw]) return raw
+                return 'en'
+            }
+
+            function render(lang) {
+                const c = COPY[lang] || COPY.en
+                document.documentElement.lang = lang
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+                document.title = `${c.title} — ${c.app.split('·')[0].trim()}`
+                document.getElementById('t-app').textContent = c.app
+                document.getElementById('t-title').textContent = c.title
+                document.getElementById('t-updated').textContent = c.updated
+                document.getElementById('t-lang-label').textContent = c.langLabel
+                document.getElementById('t-pills').innerHTML = c.pills.map((p) => `<span class="pill">${p}</span>`).join('')
+                document.getElementById('t-s1-h').textContent = c.s1h
+                document.getElementById('t-s1-p').innerHTML = c.s1p
+                document.getElementById('t-s2-h').textContent = c.s2h
+                document.getElementById('t-s2-p').innerHTML = c.s2p
+                document.getElementById('t-s2-list').innerHTML = c.s2l.map((x) => `<li>${x}</li>`).join('')
+                document.getElementById('t-s3-h').textContent = c.s3h
+                document.getElementById('t-s3-p').innerHTML = c.s3p
+                document.getElementById('t-s4-h').textContent = c.s4h
+                document.getElementById('t-s4-list').innerHTML = c.s4l.map((x) => `<li>${x}</li>`).join('')
+                document.getElementById('t-s5-h').textContent = c.s5h
+                document.getElementById('t-s5-p').innerHTML = c.s5p
+                document.getElementById('t-s6-h').textContent = c.s6h
+                document.getElementById('t-s6-p').innerHTML =
+                    `${c.s6p} <a id="support-link" href="${supportHref}" rel="noopener noreferrer">GitHub Issues</a>.`
+                document.getElementById('t-footer').textContent = c.footer
+                sel.value = lang
+            }
+
+            const initial = resolveInitialLang()
+            if (initial !== 'en') render(initial)
+            else sel.value = 'en'
+
+            sel.addEventListener('change', () => {
+                const next = sel.value
+                render(next)
+                const url = new URL(location.href)
+                if (next === 'en') url.searchParams.delete('lang')
+                else url.searchParams.set('lang', next)
+                history.replaceState(null, '', url.toString())
+            })
+        </script>
+    </body>
+</html>

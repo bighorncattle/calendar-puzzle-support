@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Calendar Puzzle — Chrome Extension Support</title>
+        <style>
+            :root {
+                --bg: #f6f3eb;
+                --paper: #fffdf8;
+                --ink: #1e2436;
+                --muted: #5a6275;
+                --line: #e3ddd0;
+                --accent: #d9483b;
+                --badge-bg: #eef5f0;
+                --badge-ink: #1f5c3a;
+                --btn-bg: #1e2436;
+                --btn-ink: #fffdf8;
+            }
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --bg: #15171d;
+                    --paper: #1d2028;
+                    --ink: #eceef4;
+                    --muted: #a4acb9;
+                    --line: #2e3340;
+                    --accent: #f06558;
+                    --badge-bg: #1c3127;
+                    --badge-ink: #7edba8;
+                    --btn-bg: #eceef4;
+                    --btn-ink: #15171d;
+                }
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                background: var(--bg);
+                color: var(--ink);
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans',
+                    'Microsoft YaHei UI', 'Noto Sans', sans-serif;
+                line-height: 1.7;
+                -webkit-font-smoothing: antialiased;
+            }
+            .wrap {
+                max-width: 760px;
+                margin: 0 auto;
+                padding: 40px 20px 64px;
+            }
+            .card {
+                background: var(--paper);
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                padding: 36px 38px;
+                box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+            }
+            @media (max-width: 600px) {
+                .card {
+                    padding: 24px 20px;
+                }
+            }
+            .eyebrow {
+                display: inline-block;
+                font-size: 12px;
+                font-weight: 700;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                color: var(--accent);
+            }
+            h1 {
+                margin: 6px 0 8px;
+                font-size: 30px;
+                line-height: 1.25;
+            }
+            .lead {
+                margin: 0 0 18px;
+                color: var(--muted);
+                font-size: 15.5px;
+            }
+            .pill-row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                margin: 0 0 24px;
+            }
+            .pill {
+                display: inline-block;
+                padding: 4px 11px;
+                border-radius: 999px;
+                background: var(--badge-bg);
+                color: var(--badge-ink);
+                font-size: 12.5px;
+                font-weight: 600;
+            }
+            .actions {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+                margin: 22px 0 28px;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                padding: 10px 18px;
+                border-radius: 9px;
+                font-size: 14.5px;
+                font-weight: 600;
+                text-decoration: none;
+                border: 1px solid var(--line);
+            }
+            .btn-primary {
+                background: var(--accent);
+                border-color: var(--accent);
+                color: #fff;
+            }
+            .btn-secondary {
+                background: var(--bg);
+                color: var(--ink);
+            }
+            .btn:hover {
+                opacity: 0.9;
+            }
+            h2 {
+                margin: 26px 0 10px;
+                font-size: 18px;
+            }
+            ul {
+                margin: 0 0 14px;
+                padding-inline-start: 22px;
+            }
+            li {
+                margin-bottom: 6px;
+            }
+            footer {
+                margin-top: 28px;
+                padding-top: 18px;
+                border-top: 1px solid var(--line);
+                font-size: 13px;
+                color: var(--muted);
+            }
+        </style>
+    </head>
+    <body>
+        <main class="wrap">
+            <article class="card">
+                <span class="eyebrow">Chrome Extension · Manifest V3</span>
+                <h1>Calendar Puzzle</h1>
+                <p class="lead">
+                    A free, offline daily calendar polyomino puzzle for Google Chrome. Fit every piece onto the board so
+                    only today's month, day, and weekday remain visible.
+                </p>
+
+                <div class="pill-row">
+                    <span class="pill">Free &amp; Offline</span>
+                    <span class="pill">5 Themes</span>
+                    <span class="pill">5 Difficulty Tiers</span>
+                    <span class="pill">28 Languages</span>
+                    <span class="pill">Zero Tracking</span>
+                </div>
+
+                <div class="actions">
+                    <a class="btn btn-primary" href="./privacy.html">Privacy Policy (28 Languages)</a>
+                    <a
+                        class="btn btn-secondary"
+                        href="https://github.com/bighorncattle/calendar-puzzle-support/issues"
+                        rel="noopener noreferrer"
+                        >Support &amp; Bug Reports (GitHub Issues)</a
+                    >
+                </div>
+
+                <section>
+                    <h2>Highlights</h2>
+                    <ul>
+                        <li><strong>Popup &amp; Side Panel</strong>: Switch seamlessly between toolbar popup and persistent side panel without losing your draft.</li>
+                        <li><strong>Daily Check-In &amp; Streaks</strong>: Optional subtle toolbar badge reminds you of today's puzzle, synchronized across your own Chrome browsers via Chrome Sync.</li>
+                        <li><strong>Five Distinct Themes</strong>: Riso, Walnut, Sunny, Bridge, and Pixel — each with custom graphics and synthesized WebAudio sound effects.</li>
+                        <li><strong>Privacy First</strong>: Zero external network requests, zero host permissions, no ads, and no telemetry.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Need Help? / 问题反馈</h2>
+                    <p>
+                        If you encounter a bug or have a suggestion, please open an issue on
+                        <a
+                            href="https://github.com/bighorncattle/calendar-puzzle-support/issues"
+                            rel="noopener noreferrer"
+                            >GitHub Issues</a
+                        >. Read our full <a href="./privacy.html">Privacy Policy</a> (available in 28 languages,
+                        including <a href="./privacy.html?lang=zh-CN">简体中文</a>).
+                    </p>
+                </section>
+
+                <footer>Calendar Puzzle — Free, offline, zero-tracking Chrome Extension (Chrome 127+).</footer>
+            </article>
+        </main>
+    </body>
+</html>
